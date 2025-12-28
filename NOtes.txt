@@ -1,0 +1,32 @@
+
+Apache Kafka
+	Apache Kafka is a publish-subscribe messaging system...!
+
+	MS1 : Publisher --- Who sends the data 
+		Scenario 1 :	API GET API : publish
+		Send the data 
+		Asynchronous commination ---- kafka
+	MS2 : Subscriber --- Who receives the data 
+			this automatically will receive the message
+	1. Kafka Broker
+			broker --- inform exchangers
+			P / C they will not directly interact --- they use KAFKA in between
+  					   Clustered 
+			Producer ---------> Kafka broker 1 ---------> Consumer 
+					    Kafka broker 2 
+				            Kafka broker 3
+	2. Producers
+			A producer is an application that sends messages to Kafka topics.
+			 Producers do not send data directly to consumers;
+			 they only publish messages to Kafka brokers.
+	3. Consumers 
+			A consumer is an application that reads messages from Kafka topics.
+			 Any application with permission can consume data from Kafka. 
+			Consumers pull messages from brokers.
+	4. Kafka Topic  
+			each  Cluster can have multiple Topics 
+	5. Zookeeper
+			kafka version 4 + ----> KRaft
+	
+
+	
